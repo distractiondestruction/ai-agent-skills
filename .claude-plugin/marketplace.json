@@ -1,0 +1,12 @@
+{
+  "name": "dd-agent-toolkit",
+  "description": "AI agent skills for small business owners and individual builders.",
+  "owner": { "name": "DistractionDestruction" },
+  "plugins": [
+    {
+      "name": "dd-agent-toolkit",
+      "source": "./",
+      "description": "AI agent skills for small business owners and individual builders."
+    }
+  ]
+}

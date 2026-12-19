@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "dd-agent-toolkit",
+  "version": "1.0.0",
+  "description": "AI agent skills for small business owners and individual builders.",
+  "author": { "name": "DistractionDestruction", "url": "https://github.com/distractiondestruction" },
+  "homepage": "https://github.com/distractiondestruction/ai-agent-skills",
+  "repository": "https://github.com/distractiondestruction/ai-agent-skills",
+  "license": "Apache-2.0",
+  "keywords": ["skills", "productivity", "development", "documentation", "security"]
+}
